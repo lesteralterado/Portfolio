@@ -34,3 +34,5 @@ pnpm-debug.log*
 *.suo
 *.ntvs*
 *.njsproj
+
+.ssr/
